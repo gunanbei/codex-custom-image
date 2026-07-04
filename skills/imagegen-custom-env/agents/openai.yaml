@@ -1,0 +1,6 @@
+interface:
+  display_name: "Image Gen"
+  short_description: "Default image generation with custom env"
+  default_prompt: "Use $imagegen-custom-env to generate or edit images with project .env or launchctl credentials and the skill's managed global Python runtime."
+policy:
+  allow_implicit_invocation: true
